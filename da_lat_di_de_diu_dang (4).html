@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#174c3c">
+<title>Đà Lạt Đi Để Dịu Dàng | Cẩm nang du lịch</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23174c3c'/%3E%3Cpath d='M50 12 20 58h18L27 84h46L62 58h18z' fill='%23f4d58d'/%3E%3C/svg%3E">
+<style>
+:root{--green:#174c3c;--sage:#739b82;--gold:#d8ad62;--cream:#f7f5ef;--ink:#24332c;--muted:#66756d;--white:#fff;--line:#e4e8e1}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.65}
+a{color:inherit}img{max-width:100%;display:block}.wrap{width:min(1140px,92%);margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(247,245,239,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.navbar{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-weight:800;color:var(--green);letter-spacing:.2px}
+.logo{width:43px;height:43px;flex:none}.brand small{display:block;font-size:10px;letter-spacing:2px;color:var(--muted);font-weight:600}
+nav{display:flex;gap:6px;align-items:center;flex-wrap:wrap}nav a{text-decoration:none;padding:9px 12px;border-radius:22px;font-size:13px;font-weight:700;color:#40554a}nav a:hover,nav a.active{background:var(--green);color:white}
+.menu-btn{display:none;border:0;background:var(--green);color:white;padding:9px 13px;border-radius:9px}
+.hero{min-height:590px;display:grid;align-items:center;background:linear-gradient(90deg,rgba(12,42,32,.82),rgba(12,42,32,.25)),url('https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=2000&q=85') center/cover;color:white}
+.hero-inner{padding:90px 0;max-width:720px}.eyebrow{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);font-weight:800}
+h1{font-size:clamp(42px,7vw,76px);line-height:1.05;margin:18px 0 20px;letter-spacing:-2px}.hero p{font-size:18px;max-width:610px;color:#f2f5ef}
+.btn{display:inline-block;margin-top:20px;padding:13px 22px;border-radius:28px;background:var(--gold);color:#20382d;text-decoration:none;font-weight:800;border:0;cursor:pointer}
+section.page{padding:78px 0;scroll-margin-top:85px}.page:nth-of-type(even){background:#fff}
+.kicker{color:var(--sage);font-weight:800;letter-spacing:2px;text-transform:uppercase;font-size:11px}
+h2{font-size:clamp(30px,4vw,44px);line-height:1.15;color:var(--green);margin:9px 0 15px;letter-spacing:-.8px}
+.lead{font-size:17px;color:var(--muted);max-width:760px;margin:0 0 32px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:white;border:1px solid var(--line);border-radius:17px;overflow:hidden;box-shadow:0 8px 24px rgba(25,55,40,.06)}
+.card img{width:100%;height:220px;object-fit:cover}.card-body{padding:20px}.card h3{margin:0 0 8px;color:var(--green);font-size:20px}.tag{display:inline-block;background:#edf3ed;color:var(--green);padding:4px 9px;border-radius:20px;font-size:11px;font-weight:800}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center}.photo{width:100%;height:390px;object-fit:cover;border-radius:18px}
+.info-list{padding:0;list-style:none}.info-list li{padding:11px 0;border-bottom:1px solid var(--line)}.info-list strong{color:var(--green)}
+.callout{background:#edf3ed;border-left:4px solid var(--sage);padding:18px 22px;border-radius:0 12px 12px 0;margin:25px 0}
+.itinerary{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.day{padding:23px;background:#f7f8f4;border-radius:15px;border-top:4px solid var(--gold)}.day h3{color:var(--green);margin-top:0}
+.mapbox, .formbox{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:white}.mapbox iframe{width:100%;height:360px;border:0}
+.formbox{padding:22px}.formbox iframe{width:100%;height:650px;border:0}
+.chart-wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center;background:white;padding:25px;border:1px solid var(--line);border-radius:16px}
+.bars{display:grid;gap:17px}.bar-label{display:flex;justify-content:space-between;font-weight:700;font-size:14px}.track{height:13px;background:#e9eee8;border-radius:20px;overflow:hidden;margin-top:6px}.fill{height:100%;background:var(--sage);border-radius:20px}
+.note{font-size:12px;color:#7b6250;background:#fff7e9;padding:12px 15px;border-radius:10px;margin-top:18px}
+footer{background:#12392e;color:#e9f0e9;padding:42px 0}.footer-grid{display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap}footer p{color:#c5d5ca;font-size:14px}
+.small{font-size:13px;color:var(--muted)}.pill{display:inline-block;padding:6px 11px;background:#f1eadb;border-radius:20px;color:#71572b;font-size:12px;font-weight:700;margin:4px}
+@media(max-width:800px){.grid{grid-template-columns:1fr 1fr}.two,.chart-wrap{grid-template-columns:1fr}.itinerary{grid-template-columns:1fr}.hero{min-height:520px}}
+@media(max-width:620px){.navbar{padding:12px 0;align-items:flex-start}.menu-btn{display:block}nav{display:none;position:absolute;top:68px;left:0;right:0;background:var(--cream);padding:12px 4%;border-bottom:1px solid var(--line)}nav.open{display:grid;grid-template-columns:1fr 1fr}nav a{padding:11px}.grid{grid-template-columns:1fr}.hero{min-height:500px}.hero-inner{padding:70px 0}section.page{padding:58px 0}.photo{height:270px}.formbox iframe{height:700px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap navbar">
+  <a class="brand" href="#trang-chu" aria-label="Đà Lạt Đi Để Dịu Dàng - Trang chủ">
+   <svg class="logo" viewBox="0 0 100 100" role="img" aria-label="Logo ngọn thông Đà Lạt"><rect width="100" height="100" rx="24" fill="#174c3c"/><path d="M50 10 22 53h17L27 82h46L61 53h17z" fill="#d8ad62"/><path d="M50 22v59" stroke="#fff" stroke-width="3" opacity=".8"/></svg>
+   <span>ĐÀ LẠT<small>ĐI ĐỂ DỊU DÀNG</small></span>
+  </a>
+  <button class="menu-btn" onclick="document.querySelector('nav').classList.toggle('open')">☰ Menu</button>
+  <nav id="main-nav">
+   <a href="#trang-chu">Trang chủ</a><a href="#kham-pha">Khám phá</a><a href="#lich-trinh">Lịch trình</a><a href="#cam-nang">Cẩm nang</a><a href="#khao-sat">Khảo sát</a>
+  </nav>
+ </div>
+</header>
+
+<main>
+<section class="hero" id="trang-chu">
+ <div class="wrap hero-inner">
+  <div class="eyebrow">Cẩm nang du lịch • Thành phố ngàn hoa</div>
+  <h1>Đà Lạt –<br>Đi để dịu dàng</h1>
+  <p>Chạm vào không khí se lạnh, dạo bước giữa rừng thông và khám phá những góc bình yên của thành phố cao nguyên.</p>
+  <a class="btn" href="#kham-pha">Bắt đầu hành trình ↗</a>
+ </div>
+</section>
+
+<section class="page" id="kham-pha">
+ <div class="wrap">
+  <div class="kicker">01 • Khám phá Đà Lạt</div>
+  <h2>Một thành phố, nhiều điều để thương</h2>
+  <p class="lead">Đà Lạt thuộc tỉnh Lâm Đồng, nằm trên cao nguyên Lâm Viên. Nơi đây được yêu thích bởi khí hậu mát mẻ, cảnh quan thiên nhiên, kiến trúc đặc trưng và nhịp sống chậm rãi.</p>
+  <div class="grid">
+   <article class="card"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=85" alt="Phong cảnh hồ và núi"><div class="card-body"><span class="tag">THIÊN NHIÊN</span><h3>Hồ Xuân Hương</h3><p>Biểu tượng giữa trung tâm thành phố, thích hợp đi dạo, ngắm cảnh và tận hưởng không khí trong lành.</p></div></article>
+   <article class="card"><img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=900&q=85" alt="Rừng thông và hồ nước"><div class="card-body"><span class="tag">CẢNH QUAN</span><h3>Đồi thông</h3><p>Những hàng thông xanh tạo nên vẻ trầm lắng, là điểm dừng chân lý tưởng cho người yêu thiên nhiên.</p></div></article>
+   <article class="card"><img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=900&q=85" alt="Không gian quán cà phê"><div class="card-body"><span class="tag">VĂN HÓA</span><h3>Cà phê và phố nhỏ</h3><p>Khám phá những quán cà phê có tầm nhìn đẹp, chợ địa phương và các con dốc đặc trưng.</p></div></article>
+  </div>
+  <div class="callout"><strong>Điểm đặc trưng:</strong> Khí hậu cao nguyên mát mẻ, cảnh quan đồi núi, hồ và rừng thông; văn hóa cà phê, nông sản và các mùa hoa tạo nên sức hút riêng của Đà Lạt.</div>
+ </div>
+</section>
+
+<section class="page" id="lich-trinh">
+ <div class="wrap">
+  <div class="kicker">02 • Gợi ý hành trình</div>
+  <h2>Lịch trình khám phá 3 ngày 2 đêm</h2>
+  <p class="lead">Lịch trình tham khảo dành cho chuyến đi lần đầu. Có thể thay đổi theo thời tiết, sức khỏe, ngân sách và giờ di chuyển.</p>
+  <div class="itinerary">
+   <div class="day"><span class="tag">NGÀY 01</span><h3>Làm quen thành phố</h3><p><strong>Sáng:</strong> Đến Đà Lạt, nhận phòng và nghỉ ngơi.</p><p><strong>Chiều:</strong> Dạo quanh Hồ Xuân Hương, Quảng trường Lâm Viên.</p><p><strong>Tối:</strong> Tham quan chợ Đà Lạt, thưởng thức món ăn địa phương.</p></div>
+   <div class="day"><span class="tag">NGÀY 02</span><h3>Thiên nhiên và trải nghiệm</h3><p><strong>Sáng:</strong> Tham quan đồi chè hoặc một điểm ngắm cảnh phù hợp.</p><p><strong>Chiều:</strong> Khám phá thác nước/khu du lịch sinh thái.</p><p><strong>Tối:</strong> Thưởng thức cà phê và nghỉ ngơi.</p></div>
+   <div class="day"><span class="tag">NGÀY 03</span><h3>Chậm lại trước khi về</h3><p><strong>Sáng:</strong> Ăn sáng, ghé vườn hoa hoặc mua đặc sản.</p><p><strong>Trưa:</strong> Trả phòng, kiểm tra hành lý.</p><p><strong>Chiều:</strong> Khởi hành về, kết thúc chuyến đi.</p></div>
+  </div>
+  <div class="two" style="margin-top:38px">
+   <div><h3 style="color:var(--green)">Một vài trải nghiệm nên thử</h3><ul class="info-list"><li>Ngắm bình minh trong tiết trời se lạnh.</li><li>Thưởng thức bánh căn, bánh ướt lòng gà và sữa đậu nành nóng.</li><li>Tham quan vườn hoa, nông trại hoặc không gian cà phê.</li><li>Mua dâu tây, trà, cà phê và đặc sản có nguồn gốc rõ ràng.</li></ul></div>
+   <img class="photo" src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1100&q=85" alt="Bình minh trên đồi Đà Lạt">
+  </div>
+ </div>
+</section>
+
+<section class="page" id="cam-nang">
+ <div class="wrap">
+  <div class="kicker">03 • Cẩm nang du lịch</div>
+  <h2>Chuẩn bị tốt để chuyến đi trọn vẹn</h2>
+  <p class="lead">Một số lưu ý thiết thực trước và trong chuyến đi Đà Lạt.</p>
+  <div class="two">
+   <div>
+    <img class="photo" src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1000&q=85" alt="Phong cảnh thiên nhiên trong chuyến đi">
+   </div>
+   <div>
+    <h3 style="color:var(--green)">Trước khi khởi hành</h3>
+    <ul class="info-list">
+     <li><strong>Trang phục:</strong> Mang áo khoác, quần áo giữ ấm nhẹ; chuẩn bị áo mưa hoặc ô.</li>
+     <li><strong>Di chuyển:</strong> Đặt vé và phương tiện trước; kiểm tra thời gian, hành lý và giấy tờ cần thiết.</li>
+     <li><strong>Lưu trú:</strong> Chọn nơi ở phù hợp ngân sách, vị trí và đánh giá đáng tin cậy.</li>
+     <li><strong>Chi phí:</strong> Dự trù tiền đi lại, ăn uống, lưu trú, vé tham quan và khoản phát sinh.</li>
+     <li><strong>Lịch trình:</strong> Kiểm tra thời tiết, giờ mở cửa và tình trạng hoạt động của điểm đến.</li>
+    </ul>
+   </div>
+  </div>
+  <div class="grid" style="margin-top:28px">
+   <div class="card"><div class="card-body"><h3>Di chuyển an toàn</h3><p>Đi đúng tốc độ, đội mũ bảo hiểm khi đi xe máy; cẩn thận ở đường đèo, dốc và khi trời mưa hoặc sương mù.</p></div></div>
+   <div class="card"><div class="card-body"><h3>Du lịch có trách nhiệm</h3><p>Không xả rác, không bẻ hoa/hái cây tại nơi công cộng; tôn trọng người dân và văn hóa địa phương.</p></div></div>
+   <div class="card"><div class="card-body"><h3>Mua sắm thông minh</h3><p>Hỏi giá trước khi mua, kiểm tra nguồn gốc sản phẩm và ưu tiên cơ sở kinh doanh niêm yết giá rõ ràng.</p></div></div>
+  </div>
+  <h3 style="color:var(--green);margin-top:42px">Bản đồ khu vực trung tâm Đà Lạt</h3>
+  <p class="small">Bản đồ Google Maps được nhúng để hỗ trợ xác định vị trí và tìm đường.</p>
+  <div class="mapbox"><iframe title="Bản đồ Đà Lạt" loading="lazy" src="https://www.google.com/maps?q=Da+Lat,+Lam+Dong,+Vietnam&output=embed" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+ </div>
+</section>
+
+<section class="page" id="khao-sat">
+ <div class="wrap">
+  <div class="kicker">04 • Góc nhìn du khách</div>
+  <h2>Khảo sát sở thích du lịch Đà Lạt</h2>
+  <p class="lead">Hãy tham gia khảo sát để chia sẻ mong muốn của bạn. Nhóm sẽ tổng hợp câu trả lời và sử dụng kết quả thực tế để hoàn thiện nội dung cẩm nang.</p>
+  <div class="formbox">
+   <h3 style="color:var(--green);margin-top:0">Google Form khảo sát</h3>
+   <p class="small">Để nhúng biểu mẫu: thay đường dẫn mẫu bên dưới bằng URL nhúng (Embed) của Google Form nhóm đã tạo.</p>
+   <iframe title="Biểu mẫu khảo sát du lịch Đà Lạt" src="https://docs.google.com/forms/d/e/1FAIpQLSd-placeholder/viewform?embedded=true">Đang tải biểu mẫu…</iframe>
+   <p class="note"><strong>Lưu ý cần làm trước khi nộp:</strong> Google Form hiện là vị trí chờ. Nhóm phải thay URL mẫu bằng URL nhúng thật của Form, sau đó kiểm tra có thể điền trực tiếp trên website.</p>
+  </div>
+  <h3 style="color:var(--green);margin:42px 0 8px">Kết quả khảo sát và nhận xét</h3>
+  <p class="small">Biểu đồ dưới đây là dữ liệu minh họa giao diện, KHÔNG phải kết quả khảo sát thật. Hãy thay bằng số liệu từ mục “Câu trả lời” của Google Forms sau khi có phản hồi.</p>
+  <div class="chart-wrap">
+   <div>
+    <h3 style="margin-top:0;color:var(--green)">Điều du khách mong muốn trải nghiệm</h3>
+    <div class="bars">
+     <div><div class="bar-label"><span>Khám phá thiên nhiên</span><span>40%</span></div><div class="track"><div class="fill" style="width:40%"></div></div></div>
+     <div><div class="bar-label"><span>Ẩm thực địa phương</span><span>25%</span></div><div class="track"><div class="fill" style="width:25%"></div></div></div>
+     <div><div class="bar-label"><span>Cà phê và check-in</span><span>20%</span></div><div class="track"><div class="fill" style="width:20%"></div></div></div>
+     <div><div class="bar-label"><span>Văn hóa, lịch sử</span><span>15%</span></div><div class="track"><div class="fill" style="width:15%"></div></div></div>
+    </div>
+   </div>
+   <div><h3 style="color:var(--green)">Nhận xét mẫu</h3><p>Các lựa chọn trong biểu đồ minh họa cho thấy thiên nhiên có thể là yếu tố thu hút khách du lịch, bên cạnh ẩm thực và trải nghiệm tại quán cà phê. Khi có dữ liệu thật, nhóm cần cập nhật tỷ lệ và viết nhận xét dựa trên phương án được chọn nhiều nhất.</p><p class="small">Nguồn cần ghi: Khảo sát trực tuyến do nhóm thực hiện, thời gian …, số người tham gia …</p></div>
+  </div>
+ </div>
+</section>
+</main>
+<footer>
+ <div class="wrap footer-grid">
+  <div><div style="font-weight:800;letter-spacing:1px">ĐÀ LẠT – ĐI ĐỂ DỊU DÀNG</div><p>Cẩm nang khám phá thành phố ngàn hoa.</p></div>
+  <div><strong>Thông tin dự án</strong><p>Môn: Tin học 12<br>Trường: THPT Nguyễn Khuyến<br>Nhóm thực hiện: [Điền tên nhóm]</p></div>
+  <div><strong>Thông điệp</strong><p>Đi nhẹ, ngắm kỹ, giữ lại những điều đẹp đẽ.</p></div>
+ </div>
+</footer>
+<script>
+const links=[...document.querySelectorAll('nav a')];
+const sections=[...document.querySelectorAll('main section[id]')];
+function updateNav(){let current='trang-chu';for(const s of sections){if(window.scrollY>=s.offsetTop-150)current=s.id;}links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+current));}
+window.addEventListener('scroll',updateNav);updateNav();
+links.forEach(a=>a.addEventListener('click',()=>document.querySelector('nav').classList.remove('open')));
+</script>
+</body>
+</html>
